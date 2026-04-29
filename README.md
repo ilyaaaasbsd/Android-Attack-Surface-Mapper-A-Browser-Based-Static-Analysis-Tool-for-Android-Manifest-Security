@@ -1,0 +1,1 @@
+# Android-Attack-Surface-Mapper-A-Browser-Based-Static-Analysis-Tool-for-Android-Manifest-Security
